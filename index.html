@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Luxe Glass Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="calculator">
+
+        <header class="calculator-header">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <div>
+                    <h1>LUXE</h1>
+                    <p>CALCULATOR</p>
+                </div>
+            </div>
+
+            <span class="version">01 / PRO</span>
+        </header>
+
+        <section class="display">
+            <div class="display-label">CALCULATION</div>
+            <input
+                type="text"
+                id="display"
+                value="0"
+                readonly
+                aria-label="Calculator display"
+            >
+        </section>
+
+        <section class="buttons">
+
+            <button class="function">AC</button>
+            <button class="function">DEL</button>
+            <button class="function">%</button>
+            <button class="operator">÷</button>
+
+            <button class="function">√</button>
+            <button class="function">x²</button>
+            <button class="function">1/x</button>
+            <button class="operator">×</button>
+
+            <button>(</button>
+            <button>)</button>
+            <button class="function">±</button>
+            <button class="operator">−</button>
+
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="operator">+</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="equals enter" aria-label="ENTER">
+                <span>E<br>N<br>T<br>E<br>R</span>
+            </button>
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+
+            <button class="zero">0</button>
+            <button>.</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
