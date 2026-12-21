@@ -1,6 +1,13 @@
-# ✦ Luxe Calculator
+# Luxe Calculator
 
 A modern calculator featuring a premium transparent crystal-glass design.
+
+## Internship Details
+- **Organization:** Oasis Infobyte
+- **Intern:** Shreya Krishna Hegde
+- **Track:** Web Development and Designing
+- **Level:** Level 2
+- **Task:** Task 1 – Calculator
 
 ## Features
 - Addition, subtraction, multiplication and division.
@@ -19,11 +26,9 @@ A modern calculator featuring a premium transparent crystal-glass design.
 - JavaScript
 
 ## How to Run
-1. Download or clone the repository.
+1. Download or clone this repository.
 2. Open the project folder in VS Code.
 3. Open `index.html` using Live Server.
 
-## Internship
-Oasis Infobyte – Web Development and Designing Internship
-
-**Task:** Level 2 – Task 1: Calculator
+## Project Screenshot
+The calculator preview is available in `calculator-preview.png`.
