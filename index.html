@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexa Secure | Welcome</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="auth-page">
+
+        <section class="auth-visual">
+
+            <div class="brand">
+                <div class="brand-icon">N</div>
+                <span>NEXA<span class="brand-light">SECURE</span></span>
+            </div>
+
+            <div class="visual-content">
+                <span class="eyebrow">YOUR SPACE. YOUR SECURITY.</span>
+
+                <h1>
+                    A smarter way
+                    to stay <span>secure.</span>
+                </h1>
+
+                <p>
+                    Welcome to a simpler digital experience.
+                    Your personal space begins with a secure sign in.
+                </p>
+
+                <div class="security-card">
+                    <div class="security-icon">✦</div>
+                    <div>
+                        <strong>Your space, protected.</strong>
+                        <p>A personal experience designed around you.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="visual-footer">
+                <span>SECURE ACCESS</span>
+                <span>·</span>
+                <span>BUILT FOR YOU</span>
+            </div>
+
+        </section>
+
+
+        <section class="auth-panel">
+
+            <div class="mobile-brand">
+                <div class="brand-icon">N</div>
+                <span>NEXA<span class="brand-light">SECURE</span></span>
+            </div>
+
+            <div class="auth-container">
+
+                <div class="form-heading">
+                    <span class="form-label" id="formLabel">WELCOME BACK</span>
+
+                    <h2 id="formTitle">Sign in to your space.</h2>
+
+                    <p id="formDescription">
+                        Enter your details to continue where you left off.
+                    </p>
+                </div>
+
+
+                <div class="form-switch">
+                    <button type="button"
+                        class="switch-btn active"
+                        id="loginTab">
+                        Sign In
+                    </button>
+
+                    <button type="button"
+                        class="switch-btn"
+                        id="registerTab">
+                        Create Account
+                    </button>
+                </div>
+
+
+                <form id="loginForm" class="auth-form">
+
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="loginPassword"
+                                aria-label="Show password">
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-option">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Remember me</span>
+                        </label>
+
+                        <span class="form-note">Secure access</span>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Sign In <span>→</span>
+                    </button>
+
+                    <p class="form-message" id="loginMessage"
+                        role="status" aria-live="polite"></p>
+
+                    <p class="switch-text">
+                        New to Nexa Secure?
+                        <button type="button" id="showRegister">
+                            Create an account
+                        </button>
+                    </p>
+
+                </form>
+
+
+                <form id="registerForm" class="auth-form hidden">
+
+                    <div class="form-group">
+                        <label for="registerName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="registerName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            minlength="2"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerEmail">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="registerPassword">Create Password</label>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                placeholder="Create a strong password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="registerPassword"
+                                aria-label="Show password">
+                                Show
+                            </button>
+                        </div>
+
+                        <span class="input-hint">
+                            Use at least 8 characters.
+                        </span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Enter your password again"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                data-target="confirmPassword"
+                                aria-label="Show password">
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Create My Account <span>→</span>
+                    </button>
+
+                    <p class="form-message" id="registerMessage"
+                        role="status" aria-live="polite"></p>
+
+                    <p class="switch-text">
+                        Already have an account?
+                        <button type="button" id="showLogin">
+                            Sign in
+                        </button>
+                    </p>
+
+                </form>
+
+                <div class="panel-footer">
+                    <span>© 2026 NEXA SECURE</span>
+                    <span>PERSONAL ACCESS EXPERIENCE</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
