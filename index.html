@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow - Your colorful personal productivity and daily task planner.">
+    <title>TaskFlow - Make Every Day Count</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="topbar">
+            <a href="#" class="brand">Task<span>Flow.</span></a>
+            <div class="today-date" id="currentDate"></div>
+        </header>
+
+        <section class="welcome-section">
+            <div class="welcome-content">
+                <p class="eyebrow">YOUR DAY, YOUR WAY ✨</p>
+                <h1>Let's make today<br><span>productive!</span></h1>
+                <p class="welcome-text">
+                    Every little step counts. Plan your tasks and make things happen.
+                </p>
+            </div>
+            <div class="welcome-illustration" aria-hidden="true">
+                <span>🚀</span>
+                <span>✨</span>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <div class="progress-heading">
+                <div>
+                    <p class="section-label">YOUR DAILY PROGRESS</p>
+                    <h2>You're making progress!</h2>
+                </div>
+                <strong id="progressPercentage">0%</strong>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <p class="progress-message" id="progressMessage">
+                Start with one task. You've got this!
+            </p>
+        </section>
+
+        <section class="task-summary">
+            <article class="summary-card total-card">
+                <div class="summary-icon">📋</div>
+                <p>Total Tasks</p>
+                <strong id="totalTasks">0</strong>
+                <span>Everything on your list</span>
+            </article>
+
+            <article class="summary-card pending-card">
+                <div class="summary-icon">⏳</div>
+                <p>Pending</p>
+                <strong id="pendingTasks">0</strong>
+                <span>Ready for action</span>
+            </article>
+
+            <article class="summary-card completed-card">
+                <div class="summary-icon">🏆</div>
+                <p>Completed</p>
+                <strong id="completedTasks">0</strong>
+                <span>Look what you've done!</span>
+            </article>
+        </section>
+
+        <section class="task-input-section">
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">MAKE IT HAPPEN</p>
+                    <h2>Add a new task <span>✍️</span></h2>
+                </div>
+                <p>One task at a time. One step closer.</p>
+            </div>
+
+            <form id="taskForm">
+                <div class="form-group task-name-group">
+                    <label for="taskInput">What needs to be done?</label>
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="e.g. Finish my project..."
+                        maxlength="100"
+                        autocomplete="off"
+                        required
+                    >
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="taskCategory">Category</label>
+                        <select id="taskCategory">
+                            <option value="Personal">Personal</option>
+                            <option value="Work">Work</option>
+                            <option value="Study">Study</option>
+                            <option value="Health">Health</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="taskPriority">Priority</label>
+                        <select id="taskPriority">
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                            <option value="Low">Low</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="taskDueDate">Due date</label>
+                        <input type="date" id="taskDueDate">
+                    </div>
+                </div>
+
+                <button type="submit" class="add-button">
+                    + Add My Task
+                </button>
+            </form>
+        </section>
+
+        <section class="task-list-section">
+            <div class="list-heading">
+                <div>
+                    <p class="section-label">YOUR PRODUCTIVITY BOARD</p>
+                    <h2>My Tasks <span>🎯</span></h2>
+                </div>
+
+                <div class="filter-buttons">
+                    <button type="button" class="filter-btn active" data-filter="all">All</button>
+                    <button type="button" class="filter-btn" data-filter="pending">Pending</button>
+                    <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="task-table">
+                    <thead>
+                        <tr>
+                            <th>Task</th>
+                            <th>Category</th>
+                            <th>Priority</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="taskList"></tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage" class="empty-message">
+                <span>🌈</span>
+                <strong>Your task list is waiting!</strong>
+                Add your first task and make today count.
+            </p>
+        </section>
+
+        <footer class="app-footer">
+            <p>Believe in yourself. Make progress every day. 💜</p>
+            <span>Made with purpose using TaskFlow.</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
