@@ -30,5 +30,12 @@ A modern calculator featuring a premium transparent crystal-glass design.
 2. Open the project folder in VS Code.
 3. Open `index.html` using Live Server.
 
-## Project Screenshot
-The calculator preview is available in `calculator-preview.png`.
+
+## 📸 Project Screenshots
+
+### Desktop View
+![Luxe Calculator Desktop View](screenshot/desktop-view.png)
+
+### Mobile View
+![Luxe Calculator Mobile View](screenshot/mobile-view.png)
+
