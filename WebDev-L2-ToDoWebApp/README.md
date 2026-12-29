@@ -1,13 +1,14 @@
 
-# 💜 TaskFlow – Make Every Day Count
+# TaskFlow – Make Every Day Count
 
-A colorful and interactive To-Do Web Application developed as part of the Oasis Infobyte Web Development and Designing Internship – Level 2, Task 3.
+## Internship Details
 
-## 🚀 About the Project
+**Organization:** Oasis Infobyte
+**Internship:** Web Development and Designing Internship
+**Level:** Level 2
+**Task:** Task 3 – To-Do Web App
+**Project:** TaskFlow – Make Every Day Count
 
-TaskFlow is a productivity dashboard that helps users organize daily activities, manage priorities, track deadlines, and monitor task completion.
-
-The application provides a simple and attractive interface with a purple-gradient design.
 
 ## ✨ Features
 
@@ -82,7 +83,7 @@ Clearing browser storage or site data may remove saved tasks.
 
 The objective of this project is to develop a functional and user-friendly To-Do Web Application using HTML, CSS, and JavaScript while demonstrating practical frontend development skills.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Dark mode.
 - Task search functionality.
@@ -91,22 +92,3 @@ The objective of this project is to develop a functional and user-friendly To-Do
 - Drag-and-drop task management.
 - Cloud synchronization.
 
-## 👩‍💻 Internship Details
-
-**Organization:** Oasis Infobyte
-
-**Internship:** Web Development and Designing Internship
-
-**Level:** Level 2
-
-**Task:** Task 3 – To-Do Web App
-
-**Project:** TaskFlow – Make Every Day Count
-
-## ❤️ Acknowledgement
-
-Thanks to Oasis Infobyte for providing an opportunity to improve practical web development skills through this internship project.
-
----
-
-Made with 💜 using HTML, CSS and JavaScript.
