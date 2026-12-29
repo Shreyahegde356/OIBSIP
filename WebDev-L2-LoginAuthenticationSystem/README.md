@@ -8,6 +8,14 @@ The application allows users to create an account, sign in using their registere
 
 It features a modern dark interface with violet accents and a responsive layout for desktop and mobile devices.
 
+## Internship Details
+
+**Organization:** Oasis Infobyte  
+**Internship:** Web Development and Designing Internship  
+**Level:** Level 2  
+**Task:** Task 4 – Login Authentication System  
+**Project:** Nexa Secure
+
 ## Features
 
 - User registration with name, email, and password.
@@ -86,17 +94,13 @@ Through this project, I practised:
 - Creating protected-page demonstrations.
 - Designing responsive user interfaces.
 
-## Internship Details
+## 📸 Project Screenshots
 
-**Organization:** Oasis Infobyte  
-**Internship:** Web Development and Designing Internship  
-**Level:** Level 2  
-**Task:** Task 4 – Login Authentication System  
-**Project:** Nexa Secure
+### Desktop View
+![Login Authentication System Desktop View](screenshot/desktop-view)
 
-## Author
-
-Developed as an individual internship project for learning and demonstrating front-end web development and authentication concepts.
+### Mobile View
+![Login Authentication System Mobile View](screenshot/mobile-view)
 
 ---
 
