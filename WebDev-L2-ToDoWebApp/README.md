@@ -4,6 +4,7 @@
 ## Internship Details
 
 **Organization:** Oasis Infobyte
+
 **Internship:** Web Development and Designing Internship
 **Level:** Level 2
 **Task:** Task 3 – To-Do Web App
