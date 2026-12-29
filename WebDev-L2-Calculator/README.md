@@ -34,8 +34,8 @@ A modern calculator featuring a premium transparent crystal-glass design.
 ## 📸 Project Screenshots
 
 ### Desktop View
-![Luxe Calculator Desktop View](screenshot/desktop-view)
+![Luxe Calculator Desktop View](screenshot/luxe-calculator-desktop.png)
 
 ### Mobile View
-![Luxe Calculator Mobile View](screenshot/mobile-view)
+![Luxe Calculator Mobile View](screenshot/luxe-calculator-mobile.png)
 
