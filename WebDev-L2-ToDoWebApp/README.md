@@ -6,8 +6,11 @@
 **Organization:** Oasis Infobyte
 
 **Internship:** Web Development and Designing Internship
+
 **Level:** Level 2
+
 **Task:** Task 3 – To-Do Web App
+
 **Project:** TaskFlow – Make Every Day Count
 
 
@@ -92,4 +95,12 @@ The objective of this project is to develop a functional and user-friendly To-Do
 - Reminder notifications.
 - Drag-and-drop task management.
 - Cloud synchronization.
+
+## 📸 Project Screenshots
+
+### Desktop View
+![ToDo Web App Desktop View](screenshot/desktop-view)
+
+### Mobile View
+![ToDo Web App Mobile View](screenshot/mobile-view)
 
