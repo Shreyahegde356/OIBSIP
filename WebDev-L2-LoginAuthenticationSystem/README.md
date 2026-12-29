@@ -1,13 +1,5 @@
 # Nexa Secure – Login Authentication System
 
-## Project Overview
-
-Nexa Secure is a responsive login authentication web application developed as part of the Oasis Infobyte Web Development and Designing Internship – Level 2, Task 4.
-
-The application allows users to create an account, sign in using their registered credentials, access a personalized dashboard, and log out.
-
-It features a modern dark interface with violet accents and a responsive layout for desktop and mobile devices.
-
 ## Internship Details
 
 **Organization:** Oasis Infobyte  
