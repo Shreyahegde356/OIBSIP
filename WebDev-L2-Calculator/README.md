@@ -1,7 +1,5 @@
 # Luxe Calculator
 
-A modern calculator featuring a premium transparent crystal-glass design.
-
 ## Internship Details
 - **Organization:** Oasis Infobyte
 - **Intern:** Shreya Krishna Hegde
