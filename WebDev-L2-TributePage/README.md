@@ -1,10 +1,13 @@
 # Sundar Pichai – Tribute Page
 
-## About the Project
+## Internship Details
 
-This project is a responsive tribute website dedicated to Sundar Pichai, CEO of Google and Alphabet. It highlights his early life, education, professional journey, achievements, leadership qualities, and inspiring life lessons.
+- Organization: Oasis Infobyte
+- Internship: Web Development and Designing
+- Level: Level 2
+- Task: Task 2 – Tribute Page
+- Project: Sundar Pichai Tribute Page
 
-The website is designed to present his journey in an elegant and easy-to-navigate format.
 
 ## Features
 
@@ -51,18 +54,14 @@ The purpose of this project is to practise front-end web development skills by c
 
 It also highlights the professional journey and contributions of Sundar Pichai as an inspiration for aspiring students and developers.
 
-## Internship Details
-
-- Organization: Oasis Infobyte
-- Internship: Web Development and Designing
-- Level: Level 2
-- Task: Task 2 – Tribute Page
-- Project: Sundar Pichai Tribute Page
-
 ## Image and Information Credits
 
 Biographical information and career milestones should be checked against reliable published sources. Any third-party photographs used in this project should be credited according to their licence and usage terms.
 
-## Author
+## 📸 Project Screenshots
 
-Created as part of the Oasis Infobyte Web Development and Designing Internship.
+### Desktop View
+![Tribute Page Desktop View](screenshot/desktop-view)
+
+### Mobile View
+![Tribute Page Mobile View](screenshot/mobile-view)
