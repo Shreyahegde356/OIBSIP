@@ -94,6 +94,4 @@ Through this project, I practised:
 ### Mobile View
 ![Login Authentication System Mobile View](screenshot/mobile-view)
 
----
 
-*Thank you for exploring Nexa Secure!*
